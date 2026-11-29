@@ -223,4 +223,12 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/madeshab15/Leetcode/tree/master/0039-combination-sum) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/madeshab15/Leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/madeshab15/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
