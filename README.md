@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/madeshab15/Leetcode/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/madeshab15/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/madeshab15/Leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/madeshab15/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/madeshab15/Leetcode/tree/master/0039-combination-sum) |
@@ -85,6 +86,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/madeshab15/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/madeshab15/Leetcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/madeshab15/Leetcode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/madeshab15/Leetcode/tree/master/0189-rotate-array) |
@@ -130,6 +132,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/madeshab15/Leetcode/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/madeshab15/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/madeshab15/Leetcode/tree/master/0242-valid-anagram) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madeshab15/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
