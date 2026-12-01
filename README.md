@@ -47,6 +47,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/madeshab15/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/madeshab15/Leetcode/tree/master/0189-rotate-array) |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/madeshab15/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/madeshab15/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/madeshab15/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -83,6 +84,7 @@
 | [0704-binary-search](https://github.com/madeshab15/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/madeshab15/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/madeshab15/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/madeshab15/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -183,6 +185,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/madeshab15/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Queue
 |  |
@@ -237,4 +240,24 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/madeshab15/Leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
