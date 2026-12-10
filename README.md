@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/madeshab15/Leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/madeshab15/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/madeshab15/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/madeshab15/Leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/madeshab15/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
@@ -97,6 +98,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/madeshab15/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/madeshab15/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/madeshab15/Leetcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/madeshab15/Leetcode/tree/master/0125-valid-palindrome) |
@@ -178,6 +180,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/madeshab15/Leetcode/tree/master/0011-container-with-most-water) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/madeshab15/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madeshab15/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/madeshab15/Leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
