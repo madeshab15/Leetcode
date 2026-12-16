@@ -19,6 +19,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/madeshab15/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/madeshab15/Leetcode/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/madeshab15/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/madeshab15/Leetcode/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madeshab15/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/madeshab15/Leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/madeshab15/Leetcode/tree/master/0198-house-robber) |
@@ -68,6 +69,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/madeshab15/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/madeshab15/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/madeshab15/Leetcode/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/madeshab15/Leetcode/tree/master/0091-decode-ways) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/madeshab15/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -193,6 +195,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/madeshab15/Leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/madeshab15/Leetcode/tree/master/0055-jump-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/madeshab15/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/madeshab15/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/madeshab15/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
