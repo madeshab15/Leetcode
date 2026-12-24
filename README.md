@@ -63,6 +63,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/madeshab15/Leetcode/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/madeshab15/Leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/madeshab15/Leetcode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/madeshab15/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1201-ugly-number-iii](https://github.com/madeshab15/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/madeshab15/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -375,4 +376,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/madeshab15/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/madeshab15/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
