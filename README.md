@@ -80,6 +80,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/madeshab15/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/madeshab15/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/madeshab15/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/madeshab15/Leetcode/tree/master/0070-climbing-stairs) |
@@ -126,6 +127,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/madeshab15/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/madeshab15/Leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/madeshab15/Leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/madeshab15/Leetcode/tree/master/0027-remove-element) |
@@ -141,6 +143,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/madeshab15/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/madeshab15/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0076-minimum-window-substring](https://github.com/madeshab15/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/madeshab15/Leetcode/tree/master/0091-decode-ways) |
 | [0125-valid-palindrome](https://github.com/madeshab15/Leetcode/tree/master/0125-valid-palindrome) |
@@ -405,4 +408,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/madeshab15/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/madeshab15/Leetcode/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
