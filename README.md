@@ -118,6 +118,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/madeshab15/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/madeshab15/Leetcode/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/madeshab15/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/madeshab15/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/madeshab15/Leetcode/tree/master/0713-subarray-product-less-than-k) |
@@ -417,4 +418,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/madeshab15/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/madeshab15/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
